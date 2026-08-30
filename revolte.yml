@@ -6,6 +6,7 @@ revolte:
     preview:
       services:
         rid_1:
+          name: calc-app
           type: WEB_SERVICE
           entryPoint: src/app/page.tsx
           specifications:
@@ -23,6 +24,7 @@ revolte:
       branch: qa
       services:
         rid_1:
+          name: calc-app
           type: WEB_SERVICE
           entryPoint: src/app/page.tsx
           specifications:
@@ -37,6 +39,7 @@ revolte:
       branch: staging
       services:
         rid_1:
+          name: calc-app
           type: WEB_SERVICE
           entryPoint: src/app/page.tsx
           specifications:
@@ -51,6 +54,7 @@ revolte:
       branch: main
       services:
         rid_1:
+          name: calc-app
           type: WEB_SERVICE
           entryPoint: src/app/page.tsx
           specifications:
