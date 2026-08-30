@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "start": "bun run dev --hostname 0.0.0.0 --port 4173",
+  "port": 4173,
+  "install": [
+    {
+      "name": "node dependencies",
+      "check": "test -d node_modules",
+      "run": "bun install",
+      "inputs": ["package.json", "bun.lock"]
+    }
+  ]
+}
