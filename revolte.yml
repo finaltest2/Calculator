@@ -2,6 +2,9 @@ revolte:
   version: '1.0'
   project: Calculator proj
   appName: Calc app
+  workflow:
+    developerWorkflow:
+      enabled: true
   env:
     preview:
       services:
